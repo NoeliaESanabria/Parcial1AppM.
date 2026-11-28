@@ -93,6 +93,8 @@ crear el canal personalizado de Android. Se maneja ese error
 para continuar con los permisos y la programación, siguiendo
 el ejemplo de la Unidad 7 del profesor.
 
+Parcial 1: [Ver demo del parcial 1 en YouTube.](https://www.youtube.com/shorts/5nek6DlTXfA)
+
 ## Autora
 
 Noelia Sanabria
