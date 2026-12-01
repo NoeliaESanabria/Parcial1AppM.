@@ -81,10 +81,7 @@ Se implementaron tres pruebas:
 1. Renderizado del nombre y los botones de ProductoItem.
 2. Ejecución de la acción de eliminar al presionar el botón.
 3. Cálculo de pendientes excluyendo los útiles comprados.
-
-4. <img width="830" height="462" alt="Captura de pantalla 2026-12-01 191453" src="https://github.com/user-attachments/assets/17080b92-2b44-40fe-a377-ad78b7d1582b" />
-
-
+ <img width="830" height="462" alt="Captura de pantalla 2026-12-01 191453" src="https://github.com/user-attachments/assets/17080b92-2b44-40fe-a377-ad78b7d1582b" />
 Resultado verificado: 3 tests aprobados en 2 archivos de pruebas.
 
 ## Notificaciones en Expo Go
